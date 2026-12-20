@@ -1,7 +1,7 @@
 namespace widgets_combo;
 
 import std;
-import .internal.core;
+import .internal.widgets_combo_core;
 
 struct ComboResult {
     ok:          bool = false,
@@ -27,6 +27,6 @@ fn filter_choices(disabled: bool, item: const u8[:], query: const u8[:]) -> Comb
     if query.len > item.len {
         return ComboResult { ok: true, rc: 0, matched: false, matched_len: 0 };
     }
-    let m = core::has_prefix(item, query);
+    let m = widgets_combo_core::has_prefix(item, query);
     return ComboResult { ok: true, rc: 0, matched: m, matched_len: if m { query.len } else { 0 } };
 }

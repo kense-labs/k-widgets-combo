@@ -1,4 +1,4 @@
-namespace core;
+namespace widgets_combo_core;
 
 fn has_prefix(item: const u8[:], query: const u8[:]) -> bool {
     if query.len > item.len { return false; }
