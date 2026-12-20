@@ -1,6 +1,6 @@
 # k-widgets-combo
 
-K1232 · 可搜索下拉框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1232 · 可搜索下拉框 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 可搜索下拉框前缀过滤与高亮定位引擎，对候选条目执行字节前缀匹配并拦截禁用态输入。
 
@@ -11,7 +11,7 @@ K1232 · 可搜索下拉框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_combo;`：
 
 ```sh
-k add kense-labs/k-widgets-combo --version "^0.1.0"
+k add kense-labs/k-widgets-combo --version "^0.1.1"
 k lock
 k audit
 ```

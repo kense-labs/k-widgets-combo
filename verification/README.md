@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `26cbcc5fc087b2c80880bf35a14c5ae494fc0a1c`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `1f01735b83752efa7786355241366b4bd0ff5191`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为可搜索下拉框前缀过滤与高亮定位引擎，对候选条目执行字节前缀匹配并拦截禁用态输入。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 8 个，为假的有 16 个。
 - 输入边界为禁用标记、查询前缀字节与候选条目数共 48 组过滤匹配验证。
-- 契约文件 SHA-256 为 `5be9022e3d89e032ef83bd4af91eb6529295617454019aa6e6c74723f5faf6b3`。
+- 契约文件 SHA-256 为 `d5ce274fa1b428f6342fcc49e616ff779a8c9b353c622dfa92d0ad489a4c43a6`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    let m = core::has_prefix(item, query);` 改为 `    let m = true;` 后，第 7 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    let m = widgets_combo_core::has_prefix(item, query);` 改为 `    let m = true;` 后，第 7 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 
