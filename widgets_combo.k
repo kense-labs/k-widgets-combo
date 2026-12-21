@@ -10,14 +10,14 @@ struct ComboResult {
     matched_len: i64  = 0,
 }
 
-fn combo_diagnostic(rc: i64) -> const u8[:] {
+inline fn combo_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "combo_disabled"; }
     if rc == 2 { return "empty_choice_item"; }
     return "unknown_error";
 }
 
-fn filter_choices(disabled: bool, item: const u8[:], query: const u8[:]) -> ComboResult {
+inline fn filter_choices(disabled: bool, item: const u8[:], query: const u8[:]) -> ComboResult {
     if disabled {
         return ComboResult { ok: false, rc: 1, .. };
     }
